@@ -10,12 +10,12 @@
   function t(field, lang){ if(field==null) return ""; if(typeof field==="string") return field; return field[lang]||field.en||""; }
 
   var LABELS = {
-    en: { summary:"Professional Summary", experience:"Professional Experience", projects:"Selected Projects",
+    en: { summary:"Professional Summary", experience:"Professional Experience", projects:"Selected Contributions",
       skills:"Skills", education:"Education", certifications:"Certifications & Professional Learning",
       helpy:"Independent Initiative", publication:"Publication", leadership:"Leadership",
       contribution:"Contribution", outcome:"Outcome", status:"Status", tech:"Technologies",
       present:"Present", contact:"Contact" },
-    ja: { summary:"職務要約", experience:"職務経歴", projects:"主な実績・プロジェクト",
+    ja: { summary:"職務要約", experience:"職務経歴", projects:"主な実績",
       skills:"スキル", education:"学歴", certifications:"資格・認定",
       helpy:"独立した取り組み", publication:"著書", leadership:"リーダーシップ",
       contribution:"業務内容", outcome:"主な実績", status:"ステータス", tech:"活用技術",
@@ -38,16 +38,7 @@
     words.forEach(function(w){ if(hay.indexOf(w) >= 0) s += 1; });
     return Math.min(s, 8);
   }
-  function selectProjects(P, opts){
-    var list = P.projects.slice();
-    list.forEach(function(p){
-      p._score = scoreItem(p.tags, opts.emphasis) + jdBoost(t(p.title,"en")+" "+p.tech.join(" "), opts.jd);
-    });
-    list.sort(function(a,b){ return b._score - a._score; });
-    var n = opts.length === "one" ? 3 : opts.length === "two" ? 5 : list.length;
-    return list.slice(0, n);
-  }
-  function bulletLimit(opts){ return opts.length === "one" ? 4 : opts.length === "two" ? 7 : 99; }
+  function bulletLimit(opts){ return opts.length === "one" ? 5 : 99; }
 
   function headerHTML(P, lang){
     return '<div class="r-header"><h1>'+esc(t(P.name,lang))+'</h1>'+
@@ -66,19 +57,9 @@
         '<p class="r-role">'+esc(t(e.roles,opts.lang))+' — '+esc(t(e.place,opts.lang))+'</p><ul>';
       e.bullets.slice(0, lim).forEach(function(b){ html += '<li>'+esc(t(b,opts.lang))+'</li>'; });
       html += '</ul>';
+      if(e.highlight) html += '<p><strong>'+esc(t(e.highlight.label,opts.lang))+':</strong> '+esc(t(e.highlight.text,opts.lang))+' '+esc(e.highlight.url)+'</p>';
       if(e.impact && opts.length === "detailed") html += '<p class="r-note">'+esc(t(e.impact,opts.lang))+'</p>';
       html += '</div>';
-    });
-    return html;
-  }
-  function projectsHTML(P, opts, L){
-    var html = '<h2>'+esc(L.projects)+'</h2>';
-    selectProjects(P, opts).forEach(function(p){
-      html += '<div class="r-project"><strong>'+esc(t(p.title,opts.lang))+'</strong>'+
-        ' <span class="r-note">('+esc(t(p.status,opts.lang))+')</span>'+
-        '<p>'+esc(t(p.contribution,opts.lang))+'</p>';
-      if(opts.length !== "one") html += '<p><em>'+esc(L.outcome)+':</em> '+esc(t(p.outcome,opts.lang))+'</p>';
-      html += '<p class="r-note">'+esc(L.tech)+': '+esc(p.tech.join(", "))+'</p></div>';
     });
     return html;
   }
@@ -163,6 +144,8 @@
       });
     html += '</table><h2>自己PR・志望職種</h2><p><strong>志望職種：</strong>'+esc(job ? t(job.label,"ja") : "")+'</p>'+
       '<p>'+esc(job ? t(job.summary,"ja") : "")+'</p>'+
+      '<p>SAP MMサポート業務として、顧客からの問い合わせ対応、要件・仕様に基づくシステム設定、社内ABAP開発チームおよび関連部門との調整、APAC複数国の顧客との連携を担当。</p>'+
+      '<p>'+esc(t(P.experience[0].highlight.text,"ja"))+' '+esc(P.experience[0].highlight.url)+'</p>'+
       '<p>'+esc(t(P.quote,"ja"))+'</p></div>';
     return html;
   }
@@ -178,8 +161,7 @@
     var L = LABELS[opts.lang];
     var html = '<div class="resume-doc" lang="'+opts.lang+'">' + headerHTML(P, opts.lang) +
       summaryHTML(P, opts, L) + experienceHTML(P, opts, L);
-    if(opts.include.projects) html += projectsHTML(P, opts, L);
-    html += skillsHTML(P, opts, L);
+    if(opts.include.projects) html += skillsHTML(P, opts, L);
     if(opts.include.helpy) html += helpyHTML(P, opts, L);
     if(opts.include.education) html += educationHTML(P, opts, L);
     if(opts.include.certs) html += certsHTML(P, opts, L);

@@ -5,13 +5,11 @@ var P = window.PROFILE;
 var lang = localStorage.getItem("sb-lang") || "en";
 
 var UI = {
-en:{skip:"Skip to content",downloadResume:"Download My Resume",heroEyebrow:"Shizuoka, Japan · Enterprise Technology × AI × Business",
-heroTitle:"AI & Business Transformation Professional",heroSub:"Connecting Enterprise Technology, Artificial Intelligence and Business Strategy.",
-exploreProjects:"Explore My Projects",contactMe:"Contact Me",viewLinkedIn:"View LinkedIn ↗",avatarNote:"Photo to be added",
-aboutKicker:"About",aboutTitle:"From engineering to AI & business transformation",expKicker:"Professional Experience",expTitle:"Experience",
-projKicker:"Featured Projects",projTitle:"Selected work & case studies",
-projLead:"Original architecture diagrams drawn from the factual project descriptions — no screenshots pretending to be deployed systems. Expand any card for the full case study.",
-helpyKicker:"Independent Initiative",eduKicker:"Education",eduTitle:"Education",certKicker:"Certifications & Learning",
+en:{skip:"Skip to content",downloadResume:"Download Resume",heroEyebrow:"Shizuoka, Japan · Enterprise Technology × AI × Business",
+heroTitle:"AI & Business Transformation Professional",exploreExperience:"Explore Experience",heroSub:"Connecting Enterprise Technology, Artificial Intelligence and Business Strategy.",
+contactMe:"Contact Me",viewLinkedIn:"View LinkedIn ↗",
+aboutKicker:"About",aboutTitle:"From engineering to AI & business transformation",expKicker:"Employment Achievements",expTitle:"Professional Experience",expLead:"Work delivered as part of Shizutetsu and Accenture employment — concise selected contributions, in one place.",
+helpyKicker:"Independent Initiatives",eduKicker:"Education",eduTitle:"Education",certKicker:"Credentials",
 certTitle:"Certifications and professional learning",
 certLead:"Grouped by nature — industry certifications, professional certificates, course completions and language qualifications are labelled distinctly. Historical or retired credentials are marked as such.",
 leadKicker:"Leadership & Community",pubKicker:"Publication",skillsKicker:"Skills",skillsTitle:"Skills & technology stack",
@@ -19,8 +17,8 @@ skillsLead:"Grouped by area. No invented expertise levels — project experience
 resumeKicker:"Resume Generator",resumeTitle:"Build my resume — English / 日本語",
 resumeLead:"Template-based generation from one central profile dataset (the same data as this page). No AI service is connected and nothing you type is sent anywhere — personal details for the 履歴書 stay in your browser only. Preview is fully editable before download.",
 fLanguage:"Resume language",fType:"Resume type",fTarget:"Target job",fEmphasis:"Experience emphasis",fLength:"Length",
-fJD:"Job description (optional — used only to prioritise matching skills/projects)",fInclude:"Include",
-incProjects:"Selected projects",incCerts:"Certifications",incEducation:"Education",incHelpy:"Helpy project",incBook:"Publication",
+fJD:"Job description (optional — used only to prioritise matching skills)",fInclude:"Include",
+incProjects:"Skills",incCerts:"Certifications",incEducation:"Education",incHelpy:"Helpy project",incBook:"Publication",
 fPersonal:"履歴書 personal details (entered by you, never stored or sent)",fDob:"Date of birth",fAddress:"Address",fPhone:"Phone",
 fPhoto:"Photo (optional, stays on this device)",generate:"Generate Resume",downloadPdf:"Download PDF (print)",
 downloadDoc:"Download Word (.doc)",printResume:"Print Resume",
@@ -28,8 +26,8 @@ pdfNote:"PDF opens the print dialog — choose “Save as PDF”. The document c
 previewLabel:"Editable preview — click any text to edit before downloading",
 contactKicker:"Contact",contactTitle:"Let's Connect",location:"Shizuoka, Japan",emailMe:"Email Me",connectLinkedIn:"Connect on LinkedIn",
 footerSub:"Profile data is maintained in one editable file (assets/profile.js) that powers both this website and every generated resume.",
-navAbout:"About",navExperience:"Experience",navProjects:"Projects",navHelpy:"Helpy",navEducation:"Education",
-navCerts:"Certifications",navSkills:"Skills",navResume:"Resume",navContact:"Contact",
+navHome:"Home",navAbout:"About",navExperience:"Experience",navProjects:"Projects",navHelpy:"Helpy",navEducation:"Education",
+navCerts:"Credentials",navResume:"Resume",navContact:"Contact",
 problem:"Business problem",contribution:"My contribution",outcome:"Key outcome",status:"Status",tech:"Tools & technologies",
 caseStudy:"Case study",responsibilities:"My responsibilities",progress:"Key progress",liveLinks:"Live links",
 certSearch:"Search certifications…",all:"All",cloud:"Cloud",ai:"AI",programming:"Programming",data:"Data",business:"Business",languages:"Languages",
@@ -40,12 +38,10 @@ footerText:"© Sachin Bavdhankar — AI & Business Transformation Professional �
 typeResume:"Professional Resume",typeCV:"Detailed CV",typeShokumu:"職務経歴書",typeRirekisho:"履歴書",
 lenOne:"One page",lenTwo:"Two pages",lenDetailed:"Detailed version",bookVisit:"Visit book website ↗",noCerts:"No certifications match."},
 ja:{skip:"本文へスキップ",downloadResume:"履歴書をダウンロード",heroEyebrow:"静岡県 · エンタープライズテクノロジー × AI × ビジネス",
-heroTitle:"AI・ビジネストランスフォーメーション推進担当",heroSub:"エンタープライズテクノロジー、人工知能、経営戦略をつなぐ。",
-exploreProjects:"プロジェクトを見る",contactMe:"お問い合わせ",viewLinkedIn:"LinkedInを見る ↗",avatarNote:"写真は後日追加予定",
-aboutKicker:"自己紹介",aboutTitle:"エンジニアリングからAI・業務改革へ",expKicker:"職務経歴",expTitle:"職務経歴",
-projKicker:"主なプロジェクト",projTitle:"選定実績・ケーススタディ",
-projLead:"事実に基づくプロジェクト説明から作成したオリジナルの構成図です。導入済みシステムに見せかけたスクリーンショットは使用していません。各カードを展開すると詳細をご覧いただけます。",
-helpyKicker:"独立した取り組み",eduKicker:"学歴",eduTitle:"学歴",certKicker:"資格・学習",
+heroTitle:"AI・業務変革／デジタルトランスフォーメーション担当",exploreExperience:"職務経歴を見る",heroSub:"エンタープライズテクノロジー、人工知能、経営戦略をつなぐ。",
+contactMe:"お問い合わせ",viewLinkedIn:"LinkedInを見る ↗",
+aboutKicker:"自己紹介",aboutTitle:"エンジニアリングからAI・業務改革へ",expKicker:"雇用先での実績",expTitle:"職務経歴",expLead:"しずてつグループおよびアクセンチュアでの雇用を通じて担当した業務を、簡潔にまとめています。",
+helpyKicker:"独立した取り組み",eduKicker:"学歴",eduTitle:"学歴",certKicker:"資格・認定",
 certTitle:"資格・認定と専門学習",
 certLead:"性質ごとに分類しています。業界認定資格、プロフェッショナル認定、コース修了、語学資格を明確に区別し、過去・終了した資格にはその旨を明記しています。",
 leadKicker:"リーダーシップ・コミュニティ",pubKicker:"著書",skillsKicker:"スキル",skillsTitle:"スキル・技術スタック",
@@ -53,8 +49,8 @@ skillsLead:"分野ごとに分類。習熟度を誇張せず、プロジェク�
 resumeKicker:"履歴書ジェネレーター",resumeTitle:"履歴書・職務経歴書を作成 — English / 日本語",
 resumeLead:"このページと同じ中央プロフィールデータからテンプレート方式で生成します。AIサービスには接続しておらず、入力内容が外部に送信されることはありません。履歴書の個人情報はブラウザ内のみで処理されます。プレビューはダウンロード前に自由に編集できます。",
 fLanguage:"言語",fType:"書類の種類",fTarget:"志望職種",fEmphasis:"強調する経験",fLength:"分量",
-fJD:"求人内容（任意 — 関連スキル／プロジェクトの優先表示にのみ使用）",fInclude:"含める項目",
-incProjects:"選定プロジェクト",incCerts:"資格・認定",incEducation:"学歴",incHelpy:"Helpyプロジェクト",incBook:"著書",
+fJD:"求人内容（任意 — 関連スキルの優先表示にのみ使用）",fInclude:"含める項目",
+incProjects:"スキル",incCerts:"資格・認定",incEducation:"学歴",incHelpy:"Helpyプロジェクト",incBook:"著書",
 fPersonal:"履歴書の個人情報（ご本人が入力。保存・送信されません）",fDob:"生年月日",fAddress:"住所",fPhone:"電話番号",
 fPhoto:"写真（任意。この端末内のみで処理）",generate:"書類を生成",downloadPdf:"PDFをダウンロード（印刷）",
 downloadDoc:"Word (.doc) をダウンロード",printResume:"印刷する",
@@ -62,15 +58,15 @@ pdfNote:"PDFは印刷ダイアログから「PDFとして保存」を選択し�
 previewLabel:"編集可能なプレビュー — ダウンロード前にテキストをクリックして編集できます",
 contactKicker:"お問い合わせ",contactTitle:"ぜひご連絡ください",location:"静岡県、日本",emailMe:"メールを送る",connectLinkedIn:"LinkedInでつながる",
 footerSub:"プロフィール情報は1つの編集可能ファイル（assets/profile.js）で管理され、このWebサイトと生成されるすべての書類に反映されます。",
-navAbout:"自己紹介",navExperience:"職務経歴",navProjects:"プロジェクト",navHelpy:"Helpy",navEducation:"学歴",
-navCerts:"資格・認定",navSkills:"スキル",navResume:"履歴書",navContact:"連絡先",
+navHome:"ホーム",navAbout:"自己紹介",navExperience:"職務経歴",navProjects:"プロジェクト",navHelpy:"Helpy",navEducation:"学歴",
+navCerts:"資格・認定",navResume:"履歴書",navContact:"連絡先",
 problem:"ビジネスの課題",contribution:"担当内容",outcome:"主な成果",status:"ステータス",tech:"活用技術",
 caseStudy:"ケーススタディ",responsibilities:"担当業務",progress:"主な進捗",liveLinks:"公開リンク",
 certSearch:"資格を検索…",all:"すべて",cloud:"クラウド",ai:"AI",programming:"プログラミング",data:"データ",business:"ビジネス",languages:"語学",
 issued:"取得",validUntil:"有効期限",historical:"過去の資格／終了したプログラム",
 kindIndustry:"業界認定資格",kindProfessional:"プロフェッショナル認定",kindCourse:"コース修了",kindLanguage:"語学資格",
 contactLead:"エンタープライズテクノロジー、人工知能、業務改革、デジタルイノベーションに取り組む専門家・組織・チームとのつながりを常に歓迎しています。",
-footerText:"© Sachin Bavdhankar — AI・ビジネストランスフォーメーション推進担当 · 静岡県",
+footerText:"© Sachin Bavdhankar — AI・業務変革／デジタルトランスフォーメーション担当 · 静岡県",
 typeResume:"Professional Resume（英語）",typeCV:"Detailed CV（英語・詳細）",typeShokumu:"職務経歴書",typeRirekisho:"履歴書",
 lenOne:"1ページ",lenTwo:"2ページ",lenDetailed:"詳細版",bookVisit:"著書サイトを見る ↗",noCerts:"該当する資格がありません。"}};
 
@@ -79,19 +75,8 @@ function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"
 function t(f){ if(f==null) return ""; if(typeof f==="string") return f; return f[lang]||f.en||""; }
 function u(k){ return UI[lang][k]||UI.en[k]||k; }
 
-var NAV=[["about","navAbout"],["experience","navExperience"],["projects","navProjects"],["helpy","navHelpy"],
-["education","navEducation"],["certifications","navCerts"],["skills","navSkills"],["resume","navResume"],["contact","navContact"]];
-
-function diagram(arch){
-  var w=560,h=64,bw=Math.floor((w-20)/arch.length)-8,svg='<svg class="diagram" viewBox="0 0 '+w+' '+h+'" role="img" aria-label="Architecture diagram">';
-  arch.forEach(function(step,i){
-    var x=10+i*(bw+8);
-    svg+='<rect x="'+x+'" y="12" width="'+bw+'" height="40" rx="8" class="d-box"/>'+
-      '<text x="'+(x+bw/2)+'" y="37" text-anchor="middle" class="d-text">'+esc(step)+'</text>';
-    if(i<arch.length-1) svg+='<text x="'+(x+bw+4)+'" y="38" text-anchor="middle" class="d-arrow">→</text>';
-  });
-  return svg+"</svg>";
-}
+var NAV=[["top","navHome"],["about","navAbout"],["experience","navExperience"],["helpy","navHelpy"],
+["education","navEducation"],["credentials","navCerts"],["resume","navResume"],["contact","navContact"]];
 
 var certFilter="all";
 function renderCerts(){
@@ -120,27 +105,21 @@ function render(){
   $("mainNav").innerHTML=NAV.map(function(n){return '<a href="#'+n[0]+'">'+esc(u(n[1]))+'</a>';}).join("");
   $("heroIntro").textContent=t(P.heroIntro);
   $("heroQuote").textContent="“"+t(P.quote)+"”";
-  $("heroFacts").innerHTML=P.heroFacts.map(function(f){return "<li>"+esc(t(f))+"</li>";}).join("");
-  $("focusRow").innerHTML=P.focusAreas.map(function(f){
-    return '<div class="focus-card"><span class="focus-icon">'+f.icon+'</span><strong>'+esc(t(f))+'</strong></div>';}).join("");
+  $("heroFacts").innerHTML=P.heroFacts.map(function(f){return "<li><span>"+esc(t(f.label))+"</span><strong>"+esc(t(f))+"</strong></li>";}).join("");
+  $("focusRow").innerHTML=P.focusAreas.map(function(f,i){
+    return '<div class="focus-card"><span class="focus-num">0'+(i+1)+'</span><strong>'+esc(t(f))+'</strong></div>';}).join("");
   $("aboutLead").textContent=t(P.aboutLead);
   $("journey").innerHTML=P.journey.map(function(j){
     return '<div class="journey-item"><span class="journey-period">'+esc(j.period)+'</span><p>'+esc(t(j))+'</p></div>';}).join("");
   $("progression").textContent=t(P.progression);
-  $("experienceList").innerHTML=P.experience.map(function(e){
+  $("experienceList").innerHTML='<div class="timeline">'+P.experience.map(function(e){
     return '<article class="exp-card'+(e.current?" exp-current":"")+'"><div class="exp-head"><h3>'+esc(t(e.org))+'</h3>'+
-      '<span class="exp-period">'+esc(t(e.period))+'</span></div><p class="exp-role">'+esc(t(e.roles))+' — '+esc(t(e.place))+'</p><ul>'+
+      '<span class="exp-period">'+esc(t(e.period))+'</span></div><p class="exp-role">'+esc(t(e.roles))+' — '+esc(t(e.place))+'</p>'+
+      (e.summary?'<p class="exp-summary">'+esc(t(e.summary))+'</p>':"")+'<ul>'+
       e.bullets.map(function(b){return "<li>"+esc(t(b))+"</li>";}).join("")+'</ul>'+
-      (e.impact?'<p class="editable-note">'+esc(t(e.impact))+'</p>':"")+'</article>';}).join("");
-  $("projectGrid").innerHTML=P.projects.map(function(p){
-    return '<article class="project-card"><div class="project-icon">'+p.icon+'</div><h3>'+esc(t(p.title))+'</h3>'+
-      '<p class="project-status">'+esc(u("status"))+': '+esc(t(p.status))+'</p>'+diagram(p.arch)+
-      '<p class="project-tech">'+p.tech.map(function(x){return '<span class="chip">'+esc(x)+'</span>';}).join("")+'</p>'+
-      '<details><summary>'+esc(u("caseStudy"))+'</summary>'+
-      '<p><strong>'+esc(u("problem"))+':</strong> '+esc(t(p.problem))+'</p>'+
-      '<p><strong>'+esc(u("contribution"))+':</strong> '+esc(t(p.contribution))+'</p>'+
-      '<p><strong>'+esc(u("outcome"))+':</strong> '+esc(t(p.outcome))+'</p>'+
-      '<p><strong>'+esc(u("tech"))+':</strong> '+esc(p.tech.join(", "))+'</p></details></article>';}).join("");
+      (e.highlight?'<div class="exp-highlight"><p class="highlight-label">'+esc(t(e.highlight.label))+'</p><p>'+esc(t(e.highlight.text))+'</p>'+
+        '<a class="btn btn-outline btn-small" href="'+e.highlight.url+'" target="_blank" rel="noopener">'+esc(t(e.highlight.linkLabel))+' ↗</a></div>':"")+
+      '</article>';}).join("")+'</div>';
   var h=P.helpy;
   $("helpyTitle").textContent=t(h.title);
   $("helpyBody").innerHTML='<p class="helpy-period">'+esc(t(h.period))+'</p><p class="lead">'+esc(t(h.description))+'</p>'+
@@ -166,7 +145,7 @@ function render(){
   $("bookTitle").textContent=t(P.book.title);
   $("bookBody").innerHTML='<p>'+esc(t(P.book.detail))+'</p><p><a href="'+P.book.url+'" target="_blank" rel="noopener">'+esc(u("bookVisit"))+'</a></p>';
   $("skillsGrid").innerHTML=P.skillGroups.map(function(g){
-    return '<article class="skill-card"><h3>'+g.icon+' '+esc(t(g.title))+'</h3><p>'+
+    return '<article class="skill-card"><h3>'+esc(t(g.title))+'</h3><p>'+
       g.items.map(function(i){return '<span class="chip chip-dark">'+esc(t(i))+'</span>';}).join("")+'</p></article>';}).join("");
   $("contactLead").textContent=u("contactLead");
   $("footerText").textContent=u("footerText");
