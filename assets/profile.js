@@ -1,10 +1,4 @@
-/* ============================================================
-   CENTRAL PROFILE DATA — single source of truth.
-   Edit THIS file to update the website AND every generated
-   resume (English / 日本語). Fields marked EDITABLE are
-   placeholders for Sachin to fill in later — never invent
-   metrics, testimonials, credential IDs or client names.
-   ============================================================ */
+/* Central profile data — single source of truth for this website (English / 日本語). */
 window.PROFILE = {
   name: { en: "Sachin Bavdhankar", ja: "Sachin Bavdhankar（サチン・バヴダンカル）" },
   title: { en: "AI & Business Transformation Professional", ja: "AI・業務変革／デジタルトランスフォーメーション担当" },
@@ -67,7 +61,7 @@ window.PROFILE = {
         { en: "Delivered company-wide presentations to communicate technology solutions and digital transformation initiatives.", ja: "テクノロジーソリューションとデジタルトランスフォーメーションの取り組みを伝える全社向けプレゼンテーションを実施。" }
       ],
       highlight: {
-        label: { en: "External representation", ja: "社外での代表活動" },
+        label: { en: "External representation", ja: "社外活動・代表参加" },
         text: { en: "Represented Shizutetsu Group at a prefectural foreign-talent employment event, sharing practical insights on multicultural workforce integration; the event was featured on SBS TV.",
                 ja: "静岡鉄道グループを代表し、外国人材の採用・定着をテーマとした県内イベントに参加。企業からの質問に対応し、多文化共生型の職場づくりについて実務的な視点を共有。イベントの様子はSBSテレビでも紹介されました。" },
         url: "https://lnkd.in/dKMcejdX",
@@ -120,8 +114,7 @@ window.PROFILE = {
       { label: { en: "Helpy website", ja: "Helpy Webサイト" }, url: "https://skie-buddy.github.io/helpy/" },
       { label: { en: "Nikki Pascall Tuition (UK)", ja: "Nikki Pascall Tuition（英国）" }, url: "https://skie-buddy.github.io/nikki-pascall-audlem-tuition/" },
       { label: { en: "Kambara Nihongo no Kai Ayumi (Japan)", ja: "蒲原日本語の会 あゆみ（日本）" }, url: "https://skie-buddy.github.io/kambara-nihongo-ayumi/" }
-    ],
-    slots: { en: "", ja: "" }
+    ]
   },
 
   education: [
@@ -188,39 +181,6 @@ window.PROFILE = {
     { id: "data", icon: "📊", title: { en: "Data and Business Analytics", ja: "データ・ビジネス分析" },
       items: [{ en: "Data analysis", ja: "データ分析" }, { en: "Business intelligence", ja: "ビジネスインテリジェンス" }, { en: "Dashboard development", ja: "ダッシュボード開発" }, { en: "Passenger and revenue analysis", ja: "乗客・収益分析" }, { en: "Business reporting", ja: "業務レポート作成" }] },
     { id: "business", icon: "💼", title: { en: "Business and Management", ja: "ビジネス・マネジメント" },
-      items: [{ en: "Business analysis", ja: "ビジネス分析" }, { en: "Requirements gathering", ja: "要件ヒアリング" }, { en: "Stakeholder management", ja: "ステークホルダーマネジメント" }, { en: "Executive presentations", ja: "経営層向けプレゼンテーション" }, { en: "Project coordination", ja: "プロジェクト調整" }, { en: "APAC stakeholder communication", ja: "APACステークホルダーとの連携" }, { en: "Multicultural workforce engagement", ja: "多文化共生型職場づくりへの参画" }, { en: "Digital transformation", ja: "デジタルトランスフォーメーション" }, { en: "Business process improvement", ja: "業務プロセス改善" }] }
-  ],
-
-  /* Resume tailoring: target-job summaries (factual, template-based) */
-  targetJobs: [
-    { id: "ai-transformation", label: { en: "AI Transformation Consultant", ja: "AIトランスフォーメーションコンサルタント" },
-      summary: { en: "Technology professional specialising in enterprise AI implementation and automation, with hands-on multi-agent AI workflow design at Shizutetsu Group and an AI-enabled independent initiative (Helpy). Combines consulting experience at Accenture with UIUC Gies management education (iMSM, in progress) to connect AI capability with measurable business processes.",
-                 ja: "エンタープライズAIの実装と自動化を専門とするテクノロジー人材。しずてつグループにおけるマルチエージェントAIワークフローの設計・実装や、AI活用の独立活動（Helpy）の実績を持つ。アクセンチュアでのコンサルティング経験と、UIUC Gies経営学修士課程（在学中）での学びを活かし、AIの可能性を実際の業務プロセスへつなげる。" } },
-    { id: "tech-consultant", label: { en: "Technology Consultant", ja: "テクノロジーコンサルタント" },
-      summary: { en: "Technology consultant with enterprise application, SAP MM support, cloud integration and automation experience across Accenture (India) and Shizutetsu Group (Japan), including representing Shizutetsu Group at a prefectural foreign-talent employment event featured on SBS TV. Translates business requirements into practical solutions and presents proposals to senior stakeholders including CEO, VPs and directors.",
-                 ja: "アクセンチュア（インド）およびしずてつグループ（日本）において、エンタープライズアプリケーション、クラウド連携、業務自動化に携わってきたテクノロジーコンサルタント。業務要件を実践的なソリューションへ落とし込み、CEO・副社長・部長級を含む経営層への提案経験を持つ。" } },
-    { id: "business-analyst", label: { en: "Business Analyst", ja: "ビジネスアナリスト" },
-      summary: { en: "Business-analysis oriented technology professional: requirements discussions with customers, analytics dashboards consolidating multiple views, and process automation across Kintone, AWS and AI workflows. Studying management and global business at UIUC Gies (iMSM, in progress).",
-                 ja: "ビジネス分析志向のテクノロジー人材。顧客との要件協議、複数ビューを集約する分析ダッシュボード構築、Kintone・AWS・AIワークフローによる業務自動化に従事。UIUC Gies経営学修士課程（在学中）でマネジメントとグローバルビジネスを学習中。" } },
-    { id: "ai-solutions", label: { en: "AI Solutions Consultant", ja: "AIソリューションコンサルタント" },
-      summary: { en: "AI solutions professional who prototypes fast and validates with stakeholders: multi-agent automation platform, AI-assisted client sales POC praised for requirement alignment, and AI-orchestrated website delivery through Helpy.",
-                 ja: "迅速なプロトタイピングとステークホルダーとの検証を強みとするAIソリューション人材。マルチエージェント自動化プラットフォーム、要件整合性を評価されたAI活用営業システムPOC、HelpyにおけるAI活用Webサイト提供の実績を持つ。" } },
-    { id: "cloud-automation", label: { en: "Cloud / Automation Engineer", ja: "クラウド／自動化エンジニア" },
-      summary: { en: "Cloud and automation engineer with AWS S3–Lambda–Kintone integration, CSV/billing workflow automation, UiPath and Kintone application development, and Google Cloud Digital Leader certification (valid to March 2027).",
-                 ja: "AWS S3–Lambda–Kintone連携、CSV・請求業務の自動化、UiPathおよびKintoneによるアプリ開発の経験を持つクラウド／自動化エンジニア。Google Cloud Digital Leader資格保有（2027年3月まで有効）。" } },
-    { id: "project-manager", label: { en: "Project Manager", ja: "プロジェクトマネージャー" },
-      summary: { en: "Project-coordination professional managing end-to-end delivery from prospect research and requirements to deployment (Helpy), cross-functional stakeholder presentations, and enterprise solution delivery at Shizutetsu Group. UIUC Gies iMSM in progress.",
-                 ja: "見込み客調査・要件定義から公開までの一貫したデリバリー管理（Helpy）、部門横断のステークホルダー向けプレゼンテーション、しずてつグループにおけるエンタープライズソリューション提供の経験を持つプロジェクト調整人材。UIUC Gies iMSM在学中。" } },
-    { id: "general", label: { en: "General Technology Professional", ja: "テクノロジー専門職（全般）" },
-      summary: { en: "International technology professional with experience across enterprise application development, cloud integration, business process automation and AI-assisted solutions in India and Japan, pursuing a Master of Science in Management at UIUC Gies (in progress).",
-                 ja: "インドと日本において、エンタープライズアプリケーション開発、クラウド連携、業務自動化、AI活用ソリューションに携わってきた国際的なテクノロジー人材。UIUC Gies経営学修士課程（iMSM）に在学中。" } }
-  ],
-  emphasisOptions: [
-    { id: "ai", label: { en: "AI and automation", ja: "AI・自動化" } },
-    { id: "enterprise", label: { en: "Enterprise IT", ja: "エンタープライズIT" } },
-    { id: "consulting", label: { en: "Consulting", ja: "コンサルティング" } },
-    { id: "transformation", label: { en: "Business transformation", ja: "業務改革" } },
-    { id: "cloud", label: { en: "Cloud and data", ja: "クラウド・データ" } },
-    { id: "pm", label: { en: "Project and stakeholder management", ja: "プロジェクト・ステークホルダーマネジメント" } }
+      items: [{ en: "Business analysis", ja: "ビジネス分析" }, { en: "Requirements gathering", ja: "要件ヒアリング" }, { en: "Stakeholder management", ja: "ステークホルダーマネジメント" }, { en: "Executive presentations", ja: "経営層向けプレゼンテーション" }, { en: "Project coordination", ja: "プロジェクト調整" }, { en: "APAC stakeholder communication", ja: "APACステークホルダーとの連携" }, { en: "Digital transformation", ja: "デジタルトランスフォーメーション" }, { en: "Business process improvement", ja: "業務プロセス改善" }, { en: "Multicultural workforce engagement", ja: "多文化共生・外国人材の職場づくり" }] }
   ]
 };
