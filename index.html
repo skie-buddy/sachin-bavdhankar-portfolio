@@ -6,6 +6,7 @@
 <title>Sachin Bavdhankar — AI &amp; Business Transformation Professional</title>
 <meta name="description" content="Sachin Bavdhankar — AI & Business Transformation Professional in Shizuoka, Japan. Enterprise technology, AI automation, cloud integration and business transformation. UIUC Gies iMSM in progress. Bilingual English / 日本語 portfolio and resume generator.">
 <meta name="author" content="Sachin Bavdhankar">
+<meta name="keywords" content="Sachin Bavdhankar, AI and Business Transformation, Technology Consultant, Enterprise AI, Business Analyst, Cloud and Automation, Digital Transformation, Japan Technology Professional, SAP MM, Shizuoka">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Sachin Bavdhankar — AI & Business Transformation Professional">
 <meta property="og:description" content="Connecting Enterprise Technology, Artificial Intelligence and Business Strategy. Based in Shizuoka, Japan · Shizutetsu Group · UIUC Gies iMSM (in progress).">
@@ -15,6 +16,8 @@
 <meta name="twitter:description" content="Enterprise technology, AI automation and business transformation — Shizuoka, Japan.">
 <meta name="twitter:image" content="og.svg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a1628'/%3E%3Ctext x='50' y='66' font-size='42' font-family='Georgia,serif' fill='%23e07a3f' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -45,15 +48,14 @@
         <p class="hero-intro" id="heroIntro"></p>
         <blockquote class="hero-quote" id="heroQuote"></blockquote>
         <div class="hero-buttons">
-          <a class="btn btn-copper" href="#projects" data-i18n="exploreProjects">Explore My Projects</a>
-          <a class="btn btn-outline" href="#resume" data-i18n="downloadResume">Download My Resume</a>
-          <a class="btn btn-outline" href="#contact" data-i18n="contactMe">Contact Me</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/sachin-bavdhankar-5b9637166/" target="_blank" rel="noopener" data-i18n="viewLinkedIn">View LinkedIn ↗</a>
+          <a class="btn btn-copper" href="#resume" data-i18n="downloadResume">Download Resume</a>
+          <a class="btn btn-outline" href="#experience" data-i18n="exploreExperience">Explore Experience</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/sachin-bavdhankar-5b9637166/" target="_blank" rel="noopener" data-i18n="viewLinkedIn">View LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="contactMe">Contact Me</a>
         </div>
       </div>
       <aside class="hero-card">
-        <div class="avatar" aria-label="SB">SB</div>
-        <p class="avatar-note" data-i18n="avatarNote">Photo to be added</p>
+        <figure class="portrait"><img src="assets/photo.png" alt="Sachin Bavdhankar" width="800" height="800" loading="eager"></figure>
         <ul class="hero-facts" id="heroFacts"></ul>
       </aside>
     </div>
@@ -70,15 +72,9 @@
 
   <section class="section section-dark" id="experience"><div class="wrap">
     <p class="kicker" data-i18n="expKicker">Professional Experience</p>
-    <h2 data-i18n="expTitle">Experience</h2>
+    <h2 data-i18n="expTitle">Professional Experience</h2>
+    <p class="lead" data-i18n="expLead"></p>
     <div id="experienceList"></div>
-  </div></section>
-
-  <section class="section" id="projects"><div class="wrap">
-    <p class="kicker" data-i18n="projKicker">Featured Projects</p>
-    <h2 data-i18n="projTitle">Selected work &amp; case studies</h2>
-    <p class="lead" data-i18n="projLead">Original architecture diagrams drawn from the factual project descriptions — no screenshots pretending to be deployed systems. Expand any card for the full case study.</p>
-    <div class="project-grid" id="projectGrid"></div>
   </div></section>
 
   <section class="section section-helpy" id="helpy"><div class="wrap">
@@ -91,35 +87,23 @@
     <p class="kicker" data-i18n="eduKicker">Education</p>
     <h2 data-i18n="eduTitle">Education</h2>
     <div id="educationList"></div>
+    <div class="two-col sub-block">
+      <div><p class="kicker" data-i18n="leadKicker">Leadership &amp; Community</p><h3 id="ambassadorTitle"></h3><div id="ambassadorBody"></div></div>
+      <div><p class="kicker" data-i18n="pubKicker">Publication</p><h3 id="bookTitle"></h3><div id="bookBody"></div></div>
+    </div>
   </div></section>
 
-  <section class="section section-dark" id="certifications"><div class="wrap">
+  <section class="section section-dark" id="credentials"><div class="wrap">
     <p class="kicker" data-i18n="certKicker">Certifications &amp; Learning</p>
     <h2 data-i18n="certTitle">Certifications and professional learning</h2>
     <p class="lead" data-i18n="certLead">Grouped by nature — industry certifications, professional certificates, course completions and language qualifications are labelled distinctly. Historical or retired credentials are marked as such.</p>
     <div class="filter-row" id="certFilters" role="group" aria-label="Filter"></div>
     <input type="search" id="certSearch" class="search-input">
     <div class="cert-grid" id="certGrid"></div>
-  </div></section>
-
-  <section class="section" id="leadership"><div class="wrap two-col">
-    <div>
-      <p class="kicker" data-i18n="leadKicker">Leadership &amp; Community</p>
-      <h2 id="ambassadorTitle"></h2>
-      <div id="ambassadorBody"></div>
-    </div>
-    <div>
-      <p class="kicker" data-i18n="pubKicker">Publication</p>
-      <h2 id="bookTitle"></h2>
-      <div id="bookBody"></div>
-    </div>
-  </div></section>
-
-  <section class="section section-dark" id="skills"><div class="wrap">
-    <p class="kicker" data-i18n="skillsKicker">Skills</p>
-    <h2 data-i18n="skillsTitle">Skills &amp; technology stack</h2>
-    <p class="lead" data-i18n="skillsLead">Grouped by area. No invented expertise levels — project experience is shown as project experience.</p>
-    <div class="skills-grid" id="skillsGrid"></div>
+    <div class="sub-block"><p class="kicker" data-i18n="skillsKicker">Skills</p>
+    <h3 data-i18n="skillsTitle">Skills &amp; technology stack</h3>
+    <p class="lead" data-i18n="skillsLead">Grouped by area. No invented expertise levels.</p>
+    <div class="skills-grid" id="skillsGrid"></div></div>
   </div></section>
 
   <section class="section" id="resume"><div class="wrap">
@@ -138,10 +122,10 @@
           <select id="rEmphasis"></select></label>
         <label><span data-i18n="fLength">Length</span>
           <select id="rLength"></select></label>
-        <label><span data-i18n="fJD">Job description (optional — used only to prioritise matching skills/projects)</span>
+        <label><span data-i18n="fJD">Job description (optional — used only to prioritise matching skills)</span>
           <textarea id="rJD" rows="4"></textarea></label>
         <fieldset class="toggles"><legend data-i18n="fInclude">Include</legend>
-          <label><input type="checkbox" id="incProjects" checked> <span data-i18n="incProjects">Selected projects</span></label>
+          <label><input type="checkbox" id="incProjects" checked> <span data-i18n="incProjects">Skills</span></label>
           <label><input type="checkbox" id="incCerts" checked> <span data-i18n="incCerts">Certifications</span></label>
           <label><input type="checkbox" id="incEducation" checked> <span data-i18n="incEducation">Education</span></label>
           <label><input type="checkbox" id="incHelpy" checked> <span data-i18n="incHelpy">Helpy project</span></label>
