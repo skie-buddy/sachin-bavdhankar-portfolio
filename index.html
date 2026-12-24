@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sachin Bavdhankar — AI &amp; Business Transformation Professional</title>
-<meta name="description" content="Sachin Bavdhankar — AI & Business Transformation Professional in Shizuoka, Japan. Enterprise technology, AI automation, cloud integration and business transformation. UIUC Gies iMSM in progress. Bilingual English / 日本語 portfolio and resume generator.">
+<meta name="description" content="Sachin Bavdhankar — AI & Business Transformation Professional in Shizuoka, Japan. Enterprise technology, AI automation, cloud integration and business transformation. UIUC Gies iMSM in progress. Bilingual English / 日本語 portfolio.">
 <meta name="author" content="Sachin Bavdhankar">
 <meta name="keywords" content="Sachin Bavdhankar, AI and Business Transformation, Technology Consultant, Enterprise AI, Business Analyst, Cloud and Automation, Digital Transformation, Japan Technology Professional, SAP MM, Shizuoka">
 <meta property="og:type" content="profile">
@@ -18,7 +18,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a1628'/%3E%3Ctext x='50' y='66' font-size='42' font-family='Georgia,serif' fill='%23e07a3f' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -31,7 +31,7 @@
       <span aria-hidden="true">|</span>
       <button type="button" id="langJa" class="lang-btn">日本語</button>
     </div>
-    <a class="btn btn-copper btn-small" href="#resume" data-i18n="downloadResume">Download Resume</a>
+    <a class="btn btn-copper btn-small" href="#contact" data-i18n="contactMe">Contact Me</a>
     <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
   </div>
 </header>
@@ -48,8 +48,7 @@
         <p class="hero-intro" id="heroIntro"></p>
         <blockquote class="hero-quote" id="heroQuote"></blockquote>
         <div class="hero-buttons">
-          <a class="btn btn-copper" href="#resume" data-i18n="downloadResume">Download Resume</a>
-          <a class="btn btn-outline" href="#experience" data-i18n="exploreExperience">Explore Experience</a>
+          <a class="btn btn-copper" href="#experience" data-i18n="exploreExperience">Explore Experience</a>
           <a class="btn btn-outline" href="https://www.linkedin.com/in/sachin-bavdhankar-5b9637166/" target="_blank" rel="noopener" data-i18n="viewLinkedIn">View LinkedIn ↗</a>
           <a class="btn btn-ghost" href="#contact" data-i18n="contactMe">Contact Me</a>
         </div>
@@ -105,53 +104,6 @@
     <div class="skills-grid" id="skillsGrid"></div></div>
   </div></section>
 
-  <section class="section" id="resume"><div class="wrap">
-    <p class="kicker" data-i18n="resumeKicker">Resume Generator</p>
-    <h2 data-i18n="resumeTitle">Build my resume — English / 日本語</h2>
-    <p class="lead" data-i18n="resumeLead">Template-based generation from one central profile dataset (the same data as this page). No AI service is connected and nothing you type is sent anywhere — personal details for the 履歴書 stay in your browser only. Preview is fully editable before download.</p>
-    <div class="resume-layout">
-      <form class="resume-form" id="resumeForm" onsubmit="return false">
-        <label><span data-i18n="fLanguage">Resume language</span>
-          <select id="rLang"><option value="en">English</option><option value="ja">日本語</option></select></label>
-        <label><span data-i18n="fType">Resume type</span>
-          <select id="rType"></select></label>
-        <label><span data-i18n="fTarget">Target job</span>
-          <select id="rTarget"></select></label>
-        <label><span data-i18n="fEmphasis">Experience emphasis</span>
-          <select id="rEmphasis"></select></label>
-        <label><span data-i18n="fLength">Length</span>
-          <select id="rLength"></select></label>
-        <label><span data-i18n="fJD">Job description (optional — used only to prioritise matching skills)</span>
-          <textarea id="rJD" rows="4"></textarea></label>
-        <fieldset class="toggles"><legend data-i18n="fInclude">Include</legend>
-          <label><input type="checkbox" id="incProjects" checked> <span data-i18n="incProjects">Skills</span></label>
-          <label><input type="checkbox" id="incCerts" checked> <span data-i18n="incCerts">Certifications</span></label>
-          <label><input type="checkbox" id="incEducation" checked> <span data-i18n="incEducation">Education</span></label>
-          <label><input type="checkbox" id="incHelpy" checked> <span data-i18n="incHelpy">Helpy project</span></label>
-          <label><input type="checkbox" id="incBook"> <span data-i18n="incBook">Publication</span></label>
-        </fieldset>
-        <fieldset class="toggles" id="personalFields" hidden>
-          <legend data-i18n="fPersonal">履歴書 personal details (entered by you, never stored or sent)</legend>
-          <label><span data-i18n="fDob">Date of birth</span><input type="date" id="pDob"></label>
-          <label><span data-i18n="fAddress">Address</span><input type="text" id="pAddress" autocomplete="off"></label>
-          <label><span data-i18n="fPhone">Phone</span><input type="tel" id="pPhone" autocomplete="off"></label>
-          <label><span data-i18n="fPhoto">Photo (optional, stays on this device)</span><input type="file" id="pPhoto" accept="image/*"></label>
-        </fieldset>
-        <button type="button" class="btn btn-copper btn-block" id="generateBtn" data-i18n="generate">Generate Resume</button>
-        <div class="download-row">
-          <button type="button" class="btn btn-outline-dark" id="pdfBtn" data-i18n="downloadPdf">Download PDF (print)</button>
-          <button type="button" class="btn btn-outline-dark" id="docBtn" data-i18n="downloadDoc">Download Word (.doc)</button>
-          <button type="button" class="btn btn-outline-dark" id="printBtn" data-i18n="printResume">Print Resume</button>
-        </div>
-        <p class="form-note" data-i18n="pdfNote">PDF opens the print dialog — choose “Save as PDF”. The document contains no website navigation or decoration, with selectable text.</p>
-      </form>
-      <div class="resume-preview-wrap">
-        <p class="preview-label" data-i18n="previewLabel">Editable preview — click any text to edit before downloading</p>
-        <div class="resume-preview" id="resumePreview" contenteditable="true" spellcheck="false"></div>
-      </div>
-    </div>
-  </div></section>
-
   <section class="section section-dark" id="contact"><div class="wrap contact-wrap">
     <p class="kicker" data-i18n="contactKicker">Contact</p>
     <h2 data-i18n="contactTitle">Let's Connect</h2>
@@ -164,19 +116,16 @@
     <div class="hero-buttons">
       <a class="btn btn-copper" href="mailto:sachinbavdhankarsb@gmail.com" data-i18n="emailMe">Email Me</a>
       <a class="btn btn-outline" href="https://www.linkedin.com/in/sachin-bavdhankar-5b9637166/" target="_blank" rel="noopener" data-i18n="connectLinkedIn">Connect on LinkedIn</a>
-      <a class="btn btn-outline" href="#resume" data-i18n="downloadResume">Download Resume</a>
     </div>
   </div></section>
 </main>
 
 <footer class="footer"><div class="wrap">
   <p id="footerText"></p>
-  <p class="footer-sub" data-i18n="footerSub">Profile data is maintained in one editable file (assets/profile.js) that powers both this website and every generated resume.</p>
+  <p class="footer-sub" data-i18n="footerSub">Profile data is maintained in one file (assets/profile.js) that powers this website.</p>
 </div></footer>
 
-<div id="printArea" aria-hidden="true"></div>
-<script src="assets/profile.js?v=7"></script>
-<script src="assets/resume.js?v=7"></script>
-<script src="assets/app.js?v=7"></script>
+<script src="assets/profile.js?v=8"></script>
+<script src="assets/app.js?v=8"></script>
 </body>
 </html>
