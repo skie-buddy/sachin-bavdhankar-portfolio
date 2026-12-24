@@ -121,14 +121,13 @@ window.PROFILE = {
       { label: { en: "Nikki Pascall Tuition (UK)", ja: "Nikki Pascall Tuition（英国）" }, url: "https://skie-buddy.github.io/nikki-pascall-audlem-tuition/" },
       { label: { en: "Kambara Nihongo no Kai Ayumi (Japan)", ja: "蒲原日本語の会 あゆみ（日本）" }, url: "https://skie-buddy.github.io/kambara-nihongo-ayumi/" }
     ],
-    slots: { en: "Screenshots, architecture diagrams and customer testimonials: [EDITABLE — add only when supplied, with permission]",
-             ja: "スクリーンショット、構成図、お客様の声：［編集可能 — 許可を得たもののみ追記］" }
+    slots: { en: "", ja: "" }
   },
 
   education: [
     { school: { en: "University of Illinois Urbana-Champaign — Gies College of Business", ja: "イリノイ大学アーバナ・シャンペーン校 Gies College of Business" },
       degree: { en: "Master of Science in Management (iMSM) — online graduate programme", ja: "経営学修士課程 Master of Science in Management（iMSM）— オンライン大学院プログラム" },
-      period: { en: "July 2026 – October 2028 [EDITABLE start date] · Status: In Progress", ja: "2026年7月 – 2028年10月［開始日は編集可能］· 在学中" },
+      period: { en: "July 2026 – October 2028 · Status: In Progress", ja: "2026年7月 – 2028年10月· 在学中" },
       detail: { en: "Concentration: Global Business Challenges. Focus: management, global business challenges, business strategy, finance, organisational management. (Official programme name — not an MBA.)",
                 ja: "専攻分野：グローバルビジネス課題。マネジメント、グローバルビジネス、経営戦略、ファイナンス、組織マネジメントを中心に学習。（正式なプログラム名であり、MBAではありません。）" } },
     { school: { en: "University of Illinois Urbana-Champaign — Gies College of Business", ja: "イリノイ大学アーバナ・シャンペーン校 Gies College of Business" },
@@ -166,15 +165,15 @@ window.PROFILE = {
     { name: "JLPT N5", issuer: "JLPT", date: "2019-08", kind: "language", cats: ["languages"], skills: { en: "Japanese language proficiency (N5)", ja: "日本語能力（N5）" } },
     { name: "NAT-TEST 4Q", issuer: "NAT-TEST", date: "2020-02", kind: "language", cats: ["languages"], skills: { en: "Japanese language proficiency (4Q)", ja: "日本語能力（4級）" } },
     { name: "NAT-TEST 3Q", issuer: "NAT-TEST", date: "2021-02", kind: "language", cats: ["languages"], skills: { en: "Japanese language proficiency (3Q)", ja: "日本語能力（3級）" } },
-    { name: "EF SET", issuer: "EF SET", date: "2019-04", kind: "language", cats: ["languages"], skills: { en: "English proficiency [EDITABLE — add score]", ja: "英語能力［編集可能 — スコアを追記］" } }
+    { name: "EF SET", issuer: "EF SET", date: "2019-04", kind: "language", cats: ["languages"], skills: { en: "English proficiency", ja: "英語能力" } }
   ],
 
   ambassador: {
     title: { en: "Gies iMSM Ambassador", ja: "Gies iMSM アンバサダー" },
     org: { en: "Gies College of Business, University of Illinois Urbana-Champaign · Selected December 2026",
            ja: "イリノイ大学アーバナ・シャンペーン校 Gies College of Business · 2026年12月選出" },
-    description: { en: "Selected for the Gies Ambassador Program, representing the online Master of Science in Management community — university representation, student community engagement, international networking and academic leadership. [EDITABLE — add activities as they occur]",
-                   ja: "オンライン経営学修士課程（iMSM）コミュニティを代表するGiesアンバサダープログラムに選出。大学の代表活動、学生コミュニティへの参画、国際的なネットワーキング、学術的リーダーシップを担います。［編集可能 — 活動実績を随時追記］" }
+    description: { en: "Selected for the Gies Ambassador Program, representing the online Master of Science in Management community — university representation, student community engagement, international networking and academic leadership.",
+                   ja: "オンライン経営学修士課程（iMSM）コミュニティを代表するGiesアンバサダープログラムに選出。大学の代表活動、学生コミュニティへの参画、国際的なネットワーキング、学術的リーダーシップを担います。" }
   },
   book: {
     title: { en: "The Things Love Teaches Us", ja: "The Things Love Teaches Us（著書）" },
