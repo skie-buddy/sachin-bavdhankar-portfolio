@@ -170,12 +170,12 @@ h1,h2,h3,.brand-name{font-family:Manrope,Inter,"Noto Sans JP",sans-serif;letter-
 .btn{border-radius:2px}.btn-copper{background:#c05f2a}.btn-copper:hover{background:#a94f20;filter:none}
 .hero{background:linear-gradient(155deg,#0d1420 0%,#14243a 72%,#1a2c44 100%);padding:76px 0 52px}
 .hero-grid{background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:72px 72px}
-.hero-inner{grid-template-columns:1fr 340px;gap:64px;align-items:center}
+.hero-inner{grid-template-columns:1fr 220px;gap:64px;align-items:center}
 .hero h1{font-weight:800}.hero-title{color:#e8a06c}.eyebrow{color:#c9a27a}
 .hero-quote{border-left:2px solid #c97b4a;color:#e9dcc9}
 .hero-card{background:transparent;border:0;padding:0;text-align:left}
 .portrait{margin:0 0 22px;position:relative}
-.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;border-radius:2px;box-shadow:18px 18px 0 rgba(192,95,42,.85)}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;border-radius:2px;box-shadow:10px 10px 0 rgba(192,95,42,.85)}
 .hero-facts li{display:flex;justify-content:space-between;gap:18px;border-top:1px solid rgba(255,255,255,.14);padding:10px 0}
 .hero-facts span{color:#93a5bc;font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;padding-top:2px}
 .hero-facts strong{color:#f2f5f9;font-weight:600;text-align:right}
@@ -202,5 +202,5 @@ h1,h2,h3,.brand-name{font-family:Manrope,Inter,"Noto Sans JP",sans-serif;letter-
 .cert-card,.skill-card{background:transparent;border:0;border-top:1px solid rgba(255,255,255,.16);border-radius:0;padding:18px 4px}
 .chip{border-radius:2px;background:#f3e2d3}.chip-dark{background:rgba(255,255,255,.09)}
 .resume-form{border-radius:2px}
-@media(max-width:980px){.hero-inner{grid-template-columns:1fr;gap:40px}.portrait{max-width:380px}.focus-card{border-bottom:1px solid rgba(255,255,255,.12)}}
+@media(max-width:980px){.hero-inner{grid-template-columns:1fr;gap:40px}.portrait{max-width:220px}.focus-card{border-bottom:1px solid rgba(255,255,255,.12)}}
 @media(max-width:560px){.timeline{padding-left:24px}.exp-card:before{left:-24px}.portrait img{box-shadow:10px 10px 0 rgba(192,95,42,.85)}}
