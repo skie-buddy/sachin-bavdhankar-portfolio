@@ -154,7 +154,8 @@ window.PROFILE = {
     { name: "JLPT N5", issuer: "JLPT", date: "2019-08", kind: "language", cats: ["languages"], skills: { en: "Japanese language proficiency (N5)", ja: "日本語能力（N5）" } },
     { name: "NAT-TEST 4Q", issuer: "NAT-TEST", date: "2020-02", kind: "language", cats: ["languages"], skills: { en: "Japanese language proficiency (4Q)", ja: "日本語能力（4級）" } },
     { name: "NAT-TEST 3Q", issuer: "NAT-TEST", date: "2021-02", kind: "language", cats: ["languages"], skills: { en: "Japanese language proficiency (3Q)", ja: "日本語能力（3級）" } },
-    { name: "EF SET", issuer: "EF SET", date: "2019-04", kind: "language", cats: ["languages"], skills: { en: "English proficiency", ja: "英語能力" } }
+    { name: "EF SET", issuer: "EF SET", date: "2019-04", kind: "language", cats: ["languages"], skills: { en: "English proficiency", ja: "英語能力" } },
+    { name: "Getting Started with Cybersecurity", issuer: "IBM", date: "2026-12", kind: "course", cats: ["programming"], skills: { en: "Cybersecurity fundamentals", ja: "サイバーセキュリティ基礎" } }
   ],
 
   ambassador: {
